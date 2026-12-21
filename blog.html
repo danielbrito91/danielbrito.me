@@ -1,0 +1,9 @@
+---
+layout: default
+title: Blog
+permalink: /blog/
+---
+<h1>Blog</h1>
+<dl class="rows">{% for p in site.posts %}
+<dt>{{ p.date | date: "%b %Y" }}</dt><dd><a href="{{ p.url | relative_url }}" lang="{{ p.lang }}">{{ p.title }}</a></dd>{% endfor %}
+</dl>

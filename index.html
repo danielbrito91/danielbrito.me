@@ -1,0 +1,58 @@
+---
+layout: default
+redirect_from: /about-me/
+---
+<section class="intro">
+<img src="{{ '/assets/daniel.jpg' | relative_url }}" width="480" height="600" alt="Portrait of Daniel O. Brito">
+<div>
+<h1>Daniel O. Brito</h1>
+<p class="meta">MSc student in Computer Science, Unesp<br>Senior Data Scientist, Hotmart</p>
+<p>I build and evaluate expressive text-to-speech systems, with a focus on Brazilian Portuguese. My research covers training-free emotion control, naturalistic speech data, and listening tests with native speakers.</p>
+<p>At Hotmart, I work on voice cloning quality, speech enhancement, and TTS evaluation for AI products. Before that, I worked with data and machine learning at Itaú and Globo.</p>
+<p>I am advised by Prof. <a href="https://www.lidia.dcce.ibilce.unesp.br/candido/">Arnaldo Candido Junior</a> at <a href="https://www.lidia.dcce.ibilce.unesp.br/">LIDIA</a>, and I am part of the TaRSila group, which builds speech resources for Brazilian Portuguese.</p>
+<p class="links"><a href="mailto:{{ site.email }}">{{ site.email }}</a>{% for l in site.data.links %} <a href="{{ l.url }}">{{ l.name }}</a>{% endfor %}</p>
+</div>
+</section>
+
+<section id="work">
+<h2>Selected work</h2>
+<ol class="pubs">{% for w in site.data.work %}
+<li>
+<h3>{{ w.title }}</h3>
+{% if w.status %}<p class="meta">{{ w.status }}</p>{% endif %}
+<p>{{ w.text }}</p>
+{% if w.audio %}<p class="meta">{{ w.audio_text }}</p>
+<div class="audio">{% for a in w.audio %}<figure><figcaption>{{ a.label }}</figcaption><audio controls preload="none" src="{{ '/assets/audio/' | append: a.file | relative_url }}"></audio></figure>{% endfor %}</div>{% endif %}
+{% if w.links %}<p class="links">{% for l in w.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>{% endif %}
+</li>{% endfor %}
+</ol>
+</section>
+
+<section>
+<h2>News</h2>
+<dl class="rows">{% for n in site.data.news %}
+<dt>{{ n.date }}</dt><dd>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' }}</dd>{% endfor %}
+</dl>
+</section>
+
+<section id="publications">
+<h2>Publications</h2>
+<ol class="pubs">{% for p in site.data.publications %}
+<li>
+<h3><a href="{{ p.url }}">{{ p.title }}</a></h3>
+<p>{{ p.authors | replace: 'Daniel O. Brito', '<strong>Daniel O. Brito</strong>' }}</p>
+<p class="meta">{{ p.venue }}</p>
+{% if p.note %}<p>{{ p.note }}</p>{% endif %}
+<p class="links">{% for l in p.links %}<a href="{{ l.url }}">{{ l.name }}</a> {% endfor %}</p>
+</li>{% endfor %}
+</ol>
+</section>
+
+<section>
+<h2>Education</h2>
+<dl class="rows">
+<dt>2026–present</dt><dd>MSc in Computer Science, São Paulo State University (Unesp)</dd>
+<dt>2016–2018</dt><dd>MSc in Water Resources and Environmental Sanitation, Federal University of Rio Grande do Sul (UFRGS)</dd>
+<dt>2008–2014</dt><dd>BSc in Environmental Engineering, Federal University of Rio Grande do Sul (UFRGS)</dd>
+</dl>
+</section>

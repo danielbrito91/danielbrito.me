@@ -1,0 +1,20 @@
+# Selected work, shown before News.
+- title: Training-free emotion control
+  text: "Emotion directions are added to the speaker embedding of a language-model-based TTS system, with no training. Directions computed from English recordings are also tested on Brazilian Portuguese voices."
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2606.05367"}
+    - {name: Code, url: "https://github.com/danielbrito91/xvector-emotion-arithmetic"}
+  # Audio demo: put the files in assets/audio/ and uncomment. Nothing is shown until then.
+  # audio_text: "Transcript of the sentence, the same in all clips."
+  # audio:
+  #   - {label: Neutral, file: neutral.mp3}
+  #   - {label: Angry, file: angry.mp3}
+  #   - {label: Happy, file: happy.mp3}
+  #   - {label: Sad, file: sad.mp3}
+- title: Listening tests for emotional TTS
+  text: "A web interface for blind listening tests, with ratings of emotion and naturalness, paired comparisons, and attention checks."
+  links:
+    - {name: Code, url: "https://github.com/danielbrito91/tts-eval"}
+- title: Emotional speech corpus for Brazilian Portuguese
+  status: In progress
+  text: "A naturalistic resource built from oral-history interviews. Candidate emotional segments are selected automatically and labeled by native listeners."

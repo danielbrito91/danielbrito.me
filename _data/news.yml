@@ -1,0 +1,9 @@
+# Newest first. Markdown is allowed in text.
+- date: Oct 2026
+  text: "Talk at Data Science Summit Brasil, Curitiba, on the challenges of speech generation in the Brazilian creator economy."
+- date: Jun 2026
+  text: "New preprint on [training-free emotion control](https://arxiv.org/abs/2606.05367) in language-model-based TTS. [Code](https://github.com/danielbrito91/xvector-emotion-arithmetic) is available."
+- date: Apr 2026
+  text: "Our paper on multilingual [emotional TTS for Brazilian Portuguese](https://aclanthology.org/2026.propor-1.63/) appeared at PROPOR 2026, Salvador."
+- date: Nov 2025
+  text: "Technical report on [fine-tuning pre-trained audio models for COVID-19 detection](https://arxiv.org/abs/2511.14939)."

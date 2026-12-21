@@ -1,0 +1,27 @@
+:root{color-scheme:light dark;--bg:light-dark(#fff,#15181c);--ink:light-dark(#1b1f24,#e4e7ea);--soft:light-dark(#57606a,#a0a8b1);--line:light-dark(#d9dee3,#343a41);--link:light-dark(#0b57a4,#8cc0f5)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Sans 3","Source Sans Pro",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+nav,main,footer{max-width:860px;margin:0 auto;padding:0 20px}
+nav{display:flex;flex-wrap:wrap;gap:4px 24px;padding-block:20px}
+nav a{color:var(--ink);text-decoration:none}nav a:hover{text-decoration:underline}
+nav .me{font-weight:650;margin-right:auto}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+h1,h2,h3{line-height:1.25;text-wrap:balance}
+h1{font-size:2rem;margin:0 0 .3em}h2{font-size:1.35rem;margin:2.4em 0 .8em;padding-bottom:.3em;border-bottom:1px solid var(--line)}h3{font-size:1.08rem;margin:0}
+p{margin:.7em 0}.meta{color:var(--soft)}
+.intro{display:grid;grid-template-columns:220px 1fr;gap:36px;padding-top:24px}
+.intro img{width:100%;height:auto;border-radius:6px}
+.links{display:flex;flex-wrap:wrap;gap:4px 18px}
+.rows{display:grid;grid-template-columns:120px 1fr;gap:10px 20px;margin:0}
+.rows dt{color:var(--soft)}.rows dd{margin:0}
+.pubs{list-style:none;margin:0;padding:0}.pubs li+li{margin-top:1.9em}.pubs p{margin:.25em 0}
+article{max-width:720px}
+pre,.table{overflow-x:auto}pre{padding:14px;border:1px solid var(--line);border-radius:6px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:7px 12px 7px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:64px;padding-block:20px;color:var(--soft);font-size:15px}
+@media(max-width:640px){.intro{grid-template-columns:1fr;gap:20px}.intro img{width:170px}.rows{grid-template-columns:1fr;gap:0}.rows dd{margin-bottom:14px}}
+.audio{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px 20px;margin:.8em 0}
+.audio figure{margin:0}.audio audio{width:100%;display:block;margin-top:4px}
+.table td:first-child a{overflow-wrap:normal;white-space:nowrap}

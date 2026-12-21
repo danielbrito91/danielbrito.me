@@ -1,0 +1,25 @@
+# Newest first. "Daniel O. Brito" is set in bold automatically.
+- title: "Task-Vector Arithmetic for Emotional Expressivity Control in Language-Model-Based Text-to-Speech"
+  authors: "Daniel O. Brito, Arnaldo Candido Junior"
+  venue: "arXiv preprint, 2026"
+  url: https://arxiv.org/abs/2606.05367
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2606.05367"}
+    - {name: Code, url: "https://github.com/danielbrito91/xvector-emotion-arithmetic"}
+- title: "Síntese de Voz Emocional Multi-Idioma para Português Brasileiro: Uma Análise Comparativa de Abordagens de Ajuste Fino"
+  authors: "Daniel O. Brito, Sidney Evaldo Leal, Arnaldo Candido Junior"
+  venue: "PROPOR 2026"
+  url: https://aclanthology.org/2026.propor-1.63/
+  note: "A comparison of fine-tuning strategies for multilingual emotional TTS in Brazilian Portuguese."
+  links:
+    - {name: Paper, url: "https://aclanthology.org/2026.propor-1.63/"}
+    - {name: BibTeX, url: "https://aclanthology.org/2026.propor-1.63.bib"}
+    - {name: Code, url: "https://github.com/danielbrito91/vecl-tts"}
+    # - {name: Models, url: "https://huggingface.co/..."}  # uncomment when the VECL checkpoints are public
+- title: "Fine-tuning Pre-trained Audio Models for COVID-19 Detection: A Technical Report"
+  authors: "Daniel O. Brito, Letícia Gabriella de Souza, Marcelo Matheus Gauy, Marcelo Finger, Arnaldo Candido Junior"
+  venue: "arXiv preprint, 2025"
+  url: https://arxiv.org/abs/2511.14939
+  links:
+    - {name: Paper, url: "https://arxiv.org/abs/2511.14939"}
+    - {name: Code, url: "https://github.com/danielbrito91/AudioMAE-COVID"}

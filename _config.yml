@@ -1,0 +1,10 @@
+title: Daniel O. Brito
+description: Daniel O. Brito builds and evaluates expressive text-to-speech systems, with a focus on Brazilian Portuguese. MSc student at Unesp and senior data scientist at Hotmart.
+url: https://danielbrito91.github.io
+baseurl: /danielbrito.me
+author: Daniel O. Brito
+email: daniel.o.brito@unesp.br
+lang: en
+permalink: /:title/
+plugins: [jekyll-seo-tag, jekyll-feed, jekyll-sitemap, jekyll-redirect-from]
+exclude: [CNAME.later, _attic, Gemfile, Gemfile.lock, vendor, README.md, check.py]
