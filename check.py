@@ -2,8 +2,8 @@
 import re,sys,html,pathlib,subprocess
 from concurrent.futures import ThreadPoolExecutor
 R=pathlib.Path('_site');bad=[];ext=set()
-BASE='/danielbrito.me'  # baseurl provisório; '' quando o domínio próprio entrar
-for u in ['index.html','blog/index.html','about-me/index.html','datasets-de-tts-em-portugues/index.html','feed.xml','sitemap.xml']:
+BASE=''
+for u in ['index.html','blog/index.html','about-me/index.html','datasets-de-tts-em-portugues/index.html','feed.xml','sitemap.xml','CNAME']:
     print('existe' if (R/u).exists() else 'AUSENTE',u)
 for f in R.rglob('*.html'):
     s=f.read_text()
