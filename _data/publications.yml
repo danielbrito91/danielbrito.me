@@ -23,3 +23,9 @@
   links:
     - {name: Paper, url: "https://arxiv.org/abs/2511.14939"}
     - {name: Code, url: "https://github.com/danielbrito91/AudioMAE-COVID"}
+- title: "Performance evaluation of wastewater treatment plants in Southern Brazil"
+  authors: "Luana Camelo, Daniel O. Brito, Maria Cristina de Almeida"
+  venue: "Engenharia Sanitaria e Ambiental, v. 29, e20230060, 2024"
+  url: https://doi.org/10.1590/S1413-415220230060
+  links:
+    - {name: Paper, url: "https://www.scielo.br/j/esa/a/HHQyrK3yb4pNc8kbm7BdMms/?lang=en"}
